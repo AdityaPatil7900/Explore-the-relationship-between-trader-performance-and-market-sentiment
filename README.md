@@ -15,4 +15,7 @@ Analysis of Hyperliquid trader data merged with Fear & Greed index to understand
 3. Inspect `results/` for exported plots (optional).
 
 ## Author
-Your Name — [Email / LinkedIn]
+**Aditya Jaypalsing Patil**  
+Email: [adityapatil0790@gmail.com](mailto:Adityapatil0790@gmail.com)  
+LinkedIn: [https://www.linkedin.com/in/aditya-patil-aj7900/](https://www.linkedin.com/in/aditya-patil-aj7900/)
+
